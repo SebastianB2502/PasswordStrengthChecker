@@ -2,7 +2,7 @@
 
 ##  Descriere
 
-**Password Security Checker **  este o aplicație console scrisă în C# care evaluează nivelul de securitate al unei parole introduse de utilizator.
+Password Security Checker  este o aplicație console scrisă în C# care evaluează nivelul de securitate al unei parole introduse de utilizator.
 
 Aplicația analizează parola pe baza mai multor criterii (lungime, complexitate, pattern-uri slabe) și oferă:
 
