@@ -138,10 +138,6 @@ l#-OO(B@5Wp3
 
 ---
 
-##  Disclaimer
-
-Acest tool oferă o estimare educațională și nu garantează securitatea reală a parolelor.
-
 ###  Parolă slabă
 
 <img width="1110" height="586" alt="parolaslaba" src="https://github.com/user-attachments/assets/f029d52c-4e67-448b-987f-b47a2410b9a6" />
@@ -152,9 +148,16 @@ Acest tool oferă o estimare educațională și nu garantează securitatea real�
 
 <img width="1115" height="592" alt="parolaputernica" src="https://github.com/user-attachments/assets/dc0ebf21-dcfe-4e53-867e-7ebfb81e43d6" />
 
+---
+
 ##  Scopul proiectului
 
 Acest proiect a fost realizat pentru a înțelege concepte de bază din securitatea parolelor, precum:
 - complexitatea parolelor
 - atacuri de tip brute-force vs dictionary
 - detectarea pattern-urilor slabe.
+
+---
+##  Disclaimer
+
+Acest tool oferă o estimare educațională și nu garantează securitatea reală a parolelor.
